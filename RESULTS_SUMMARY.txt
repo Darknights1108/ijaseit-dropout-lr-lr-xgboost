@@ -1,0 +1,50 @@
+IJASEIT revision experiment results
+
+Actual completed run: run_20261210T144620_345697Z
+Original notebook retained unchanged (SHA256 verified).
+Primary protocol: stratified 60/20/20; train fit, validation selection, frozen models; no final 80% refit.
+Historical test set has previously been examined; these are exploratory revision results, not new external validation.
+
+                 scenario        model  threshold  macro_f1  dropout_recall  roc_auc  pr_auc_ap  brier
+               original21           LR      0.350    0.7716          0.7570   0.8512     0.8113 0.1477
+               original21  LR_balanced      0.450    0.7703          0.7570   0.8514     0.8117 0.1519
+               original21           RF      0.370    0.7660          0.7711   0.8503     0.8182 0.1492
+               original21      XGBoost      0.360    0.7725          0.7711   0.8629     0.8342 0.1411
+               original21   Dual_tuned      0.445    0.7653          0.7606   0.8627     0.8310 0.1450
+               original21 Hybrid_tuned      0.455    0.7651          0.7570   0.8584     0.8231 0.1482
+           no_financial18           LR      0.370    0.6934          0.6937   0.7617     0.6685 0.1908
+           no_financial18  LR_balanced      0.480    0.7026          0.6972   0.7627     0.6674 0.1965
+           no_financial18           RF      0.385    0.6804          0.6901   0.7567     0.6650 0.1924
+           no_financial18      XGBoost      0.350    0.6944          0.7465   0.7754     0.6959 0.1849
+           no_financial18   Dual_tuned      0.445    0.6836          0.7183   0.7708     0.6875 0.1913
+           no_financial18 Hybrid_tuned      0.485    0.6869          0.6620   0.7709     0.6839 0.1920
+             with_macro24           LR      0.355    0.7722          0.7465   0.8548     0.8164 0.1461
+             with_macro24  LR_balanced      0.455    0.7724          0.7500   0.8542     0.8154 0.1501
+             with_macro24           RF      0.370    0.7575          0.7817   0.8548     0.8230 0.1478
+             with_macro24      XGBoost      0.325    0.7788          0.8099   0.8693     0.8401 0.1381
+             with_macro24   Dual_tuned      0.455    0.7646          0.7500   0.8637     0.8293 0.1446
+             with_macro24 Hybrid_tuned      0.450    0.7651          0.7570   0.8629     0.8284 0.1452
+no_financial_with_macro21           LR      0.355    0.6957          0.7254   0.7650     0.6740 0.1896
+no_financial_with_macro21  LR_balanced      0.445    0.6977          0.7606   0.7652     0.6726 0.1955
+no_financial_with_macro21           RF      0.370    0.6787          0.7218   0.7629     0.6873 0.1898
+no_financial_with_macro21      XGBoost      0.370    0.6916          0.7042   0.7843     0.7185 0.1804
+no_financial_with_macro21   Dual_tuned      0.450    0.6894          0.7289   0.7730     0.6903 0.1902
+no_financial_with_macro21 Hybrid_tuned      0.450    0.6933          0.7289   0.7720     0.6881 0.1909
+
+Original fixed 80%-refit configuration reproduction:
+ threshold  accuracy  macro_f1  weighted_f1  dropout_recall  dropout_precision  dropout_f1      fpr  roc_auc  pr_auc_ap    brier  tp_dropout  fn_dropout  fp_dropout  tn_dropout   n  n_dropout  n_graduate  flagged
+     0.425  0.783747  0.777776     0.785703        0.792254           0.696594    0.741351 0.221719 0.860167    0.82769 0.146958         225          59          98         344 726        284         442      323
+
+Primary hybrid versus baselines: exact McNemar and paired bootstrap difference intervals.
+   baseline  mcnemar_holm_p  macro_f1_delta_low  macro_f1_delta_high
+         LR             1.0            -0.01828              0.00531
+LR_balanced             1.0            -0.01759              0.00697
+         RF             1.0            -0.02786              0.02456
+    XGBoost             1.0            -0.02804              0.01246
+ Dual_tuned             1.0            -0.01326              0.01334
+
+Interpretation: this run does not establish that the three-branch hybrid is superior to tuned simpler baselines. Financial-feature removal substantially reduces performance. Do not claim strict registration-time validity without verified source timestamps.
+The new main protocol has a smaller training set than the legacy 80%-refit experiment; do not mix rows from the two protocols into one fair model comparison.
+Nested-CV summaries, group denominators/intervals, calibration, multiclass, sampler results and predictive importance are available in the notebook and results folders.
+
+Validation: saved per-student predictions reproduce every reported primary metric; four scenarios share identical binary split IDs; 15 nested-CV folds per scenario; all original source bytes unchanged.

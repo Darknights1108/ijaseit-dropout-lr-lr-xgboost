@@ -1,0 +1,18 @@
+{
+  "exact_original_code_metrics": {
+    "accuracy": 0.7837465564738292,
+    "precision_macro": 0.7750962210664598,
+    "recall_macro": 0.785267032056593,
+    "f1_macro": 0.7777760447637523,
+    "f1_weighted": 0.7857032787989804,
+    "precision_Dropout": 0.6965944272445821,
+    "recall_Dropout": 0.7922535211267606,
+    "f1_Dropout": 0.7413509060955519,
+    "roc_auc_dropout": 0.8601666560448664
+  },
+  "rewritten_legacy_max_probability_difference": 1.788139358804841e-08,
+  "paper_macro_f1": 0.7778,
+  "paper_dropout_recall": 0.7923,
+  "paper_accuracy": 0.7837,
+  "note": "Exact original definition cells run with current versions. Legacy uses original XGBoost n_jobs=-1; main fair comparisons all use 4 workers. Worker count changed histogram-fit predictions in diagnostic checks."
+}

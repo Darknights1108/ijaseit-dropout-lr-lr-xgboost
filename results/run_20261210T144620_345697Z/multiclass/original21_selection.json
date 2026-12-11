@@ -1,0 +1,8 @@
+{
+  "weights": [
+    0.1,
+    0.1,
+    0.8
+  ],
+  "objective": "validation three-class macro F1; no binary threshold"
+}

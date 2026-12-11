@@ -1,0 +1,1982 @@
+[
+  {
+    "fold": 1,
+    "model": "LR",
+    "threshold": 0.315,
+    "selection_distance": 0.14061247040032385,
+    "val_macro_f1": 0.6658979515828678,
+    "val_recall": 0.7577092511013216,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "LR_balanced",
+    "threshold": 0.375,
+    "selection_distance": 0.1428419776003227,
+    "val_macro_f1": 0.6571580223996774,
+    "val_recall": 0.801762114537445,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "RF",
+    "threshold": 0.36,
+    "selection_distance": 0.09151249346185873,
+    "val_macro_f1": 0.7166979700931879,
+    "val_recall": 0.762114537444934,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "XGBoost",
+    "threshold": 0.295,
+    "selection_distance": 0.11539062930196035,
+    "val_macro_f1": 0.685179230677623,
+    "val_recall": 0.788546255506608,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "LR_basic",
+    "threshold": 0.43,
+    "selection_distance": 0.14314211971099558,
+    "val_macro_f1": 0.6744337267804756,
+    "val_recall": 0.7312775330396476,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.435,
+    "selection_distance": 0.1593934174377197,
+    "val_macro_f1": 0.650583541741098,
+    "val_recall": 0.7444933920704846,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.405,
+    "selection_distance": 0.11280081619873157,
+    "val_macro_f1": 0.6883195841876878,
+    "val_recall": 0.7841409691629956,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "Dual_tuned",
+    "threshold": 0.425,
+    "selection_distance": 0.1183648041182336,
+    "val_macro_f1": 0.6932344541243669,
+    "val_recall": 0.748898678414097,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.1,
+      0.9
+    ]
+  },
+  {
+    "fold": 1,
+    "model": "Hybrid_tuned",
+    "threshold": 0.435,
+    "selection_distance": 0.13142968071888245,
+    "val_macro_f1": 0.6830199764982374,
+    "val_recall": 0.7400881057268722,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.1,
+      0.1,
+      0.8
+    ]
+  },
+  {
+    "fold": 2,
+    "model": "LR",
+    "threshold": 0.37,
+    "selection_distance": 0.10501890977129777,
+    "val_macro_f1": 0.713747253179058,
+    "val_recall": 0.7400881057268722,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 2,
+    "model": "LR_balanced",
+    "threshold": 0.465,
+    "selection_distance": 0.10768650376445896,
+    "val_macro_f1": 0.7105184487303758,
+    "val_recall": 0.7400881057268722,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 2,
+    "model": "RF",
+    "threshold": 0.38,
+    "selection_distance": 0.12130913465209887,
+    "val_macro_f1": 0.7032103422531337,
+    "val_recall": 0.7268722466960352,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 2,
+    "model": "XGBoost",
+    "threshold": 0.35,
+    "selection_distance": 0.09736340391869967,
+    "val_macro_f1": 0.7145651551456516,
+    "val_recall": 0.7533039647577092,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 2,
+    "model": "LR_basic",
+    "threshold": 0.435,
+    "selection_distance": 0.10831469558350558,
+    "val_macro_f1": 0.6945320715036802,
+    "val_recall": 0.775330396475771,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 2,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.465,
+    "selection_distance": 0.12048738905288035,
+    "val_macro_f1": 0.6871784440881572,
+    "val_recall": 0.7577092511013216,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 2,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.395,
+    "selection_distance": 0.1094130912747645,
+    "val_macro_f1": 0.6905869087252355,
+    "val_recall": 0.801762114537445,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 2,
+    "model": "Dual_tuned",
+    "threshold": 0.425,
+    "selection_distance": 0.10399023885463773,
+    "val_macro_f1": 0.6980032979638657,
+    "val_recall": 0.7797356828193832,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.8,
+      0.19999999999999996
+    ]
+  },
+  {
+    "fold": 2,
+    "model": "Hybrid_tuned",
+    "threshold": 0.445,
+    "selection_distance": 0.0986120169082359,
+    "val_macro_f1": 0.7057716568229968,
+    "val_recall": 0.7709251101321586,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.4,
+      0.3,
+      0.3
+    ]
+  },
+  {
+    "fold": 3,
+    "model": "LR",
+    "threshold": 0.425,
+    "selection_distance": 0.12256339329295725,
+    "val_macro_f1": 0.7211827960275953,
+    "val_recall": 0.706140350877193,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 3,
+    "model": "LR_balanced",
+    "threshold": 0.48,
+    "selection_distance": 0.12031638426553783,
+    "val_macro_f1": 0.6975933954515505,
+    "val_recall": 0.7368421052631579,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 3,
+    "model": "RF",
+    "threshold": 0.355,
+    "selection_distance": 0.10070316961736148,
+    "val_macro_f1": 0.6992968303826386,
+    "val_recall": 0.8114035087719298,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 3,
+    "model": "XGBoost",
+    "threshold": 0.375,
+    "selection_distance": 0.09519465108460576,
+    "val_macro_f1": 0.7164453388605032,
+    "val_recall": 0.7543859649122807,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 3,
+    "model": "LR_basic",
+    "threshold": 0.445,
+    "selection_distance": 0.12155203677849977,
+    "val_macro_f1": 0.682861207968812,
+    "val_recall": 0.7675438596491229,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 3,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.515,
+    "selection_distance": 0.12748895083818282,
+    "val_macro_f1": 0.7013052208835342,
+    "val_recall": 0.7192982456140351,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 3,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.465,
+    "selection_distance": 0.11493211439734433,
+    "val_macro_f1": 0.7070095814422592,
+    "val_recall": 0.7324561403508771,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 3,
+    "model": "Dual_tuned",
+    "threshold": 0.46,
+    "selection_distance": 0.10677589821428823,
+    "val_macro_f1": 0.7034575106883796,
+    "val_recall": 0.7543859649122807,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "fold": 3,
+    "model": "Hybrid_tuned",
+    "threshold": 0.495,
+    "selection_distance": 0.09757781470491955,
+    "val_macro_f1": 0.7221071878329943,
+    "val_recall": 0.7412280701754386,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.2,
+      0.4,
+      0.4
+    ]
+  },
+  {
+    "fold": 4,
+    "model": "LR",
+    "threshold": 0.34,
+    "selection_distance": 0.11915447051530453,
+    "val_macro_f1": 0.6918436879152097,
+    "val_recall": 0.75,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 4,
+    "model": "LR_balanced",
+    "threshold": 0.405,
+    "selection_distance": 0.1214756732659647,
+    "val_macro_f1": 0.6800670315899762,
+    "val_recall": 0.7807017543859649,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 4,
+    "model": "RF",
+    "threshold": 0.33,
+    "selection_distance": 0.10249883225186474,
+    "val_macro_f1": 0.6975011677481353,
+    "val_recall": 0.8070175438596491,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 4,
+    "model": "XGBoost",
+    "threshold": 0.285,
+    "selection_distance": 0.12585723400151339,
+    "val_macro_f1": 0.6741427659984867,
+    "val_recall": 0.8070175438596491,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 4,
+    "model": "LR_basic",
+    "threshold": 0.45,
+    "selection_distance": 0.10824766091603265,
+    "val_macro_f1": 0.7018322053990786,
+    "val_recall": 0.7543859649122807,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 4,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.47,
+    "selection_distance": 0.12126849912496247,
+    "val_macro_f1": 0.6916108137285772,
+    "val_recall": 0.7456140350877193,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 4,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.405,
+    "selection_distance": 0.12145782346938859,
+    "val_macro_f1": 0.6857535597424136,
+    "val_recall": 0.7587719298245614,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 4,
+    "model": "Dual_tuned",
+    "threshold": 0.445,
+    "selection_distance": 0.09986591414325913,
+    "val_macro_f1": 0.7071783425732594,
+    "val_recall": 0.7631578947368421,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.8,
+      0.19999999999999996
+    ]
+  },
+  {
+    "fold": 4,
+    "model": "Hybrid_tuned",
+    "threshold": 0.46,
+    "selection_distance": 0.09086115341131472,
+    "val_macro_f1": 0.7169433417538795,
+    "val_recall": 0.7631578947368421,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.2,
+      0.4,
+      0.4
+    ]
+  },
+  {
+    "fold": 5,
+    "model": "LR",
+    "threshold": 0.34,
+    "selection_distance": 0.11751000967321507,
+    "val_macro_f1": 0.6861437171141971,
+    "val_recall": 0.7709251101321586,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 5,
+    "model": "LR_balanced",
+    "threshold": 0.44,
+    "selection_distance": 0.11046208719449573,
+    "val_macro_f1": 0.6901333333333333,
+    "val_recall": 0.788546255506608,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 5,
+    "model": "RF",
+    "threshold": 0.385,
+    "selection_distance": 0.08790850408965081,
+    "val_macro_f1": 0.7229325123747434,
+    "val_recall": 0.7577092511013216,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 5,
+    "model": "XGBoost",
+    "threshold": 0.35,
+    "selection_distance": 0.09705433221512792,
+    "val_macro_f1": 0.7074030552291422,
+    "val_recall": 0.7709251101321586,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 5,
+    "model": "LR_basic",
+    "threshold": 0.435,
+    "selection_distance": 0.1094815808631689,
+    "val_macro_f1": 0.6957632773483904,
+    "val_recall": 0.7665198237885462,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 5,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.47,
+    "selection_distance": 0.14565539252738272,
+    "val_macro_f1": 0.6653355657626522,
+    "val_recall": 0.7444933920704846,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 5,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.46,
+    "selection_distance": 0.07144761536101119,
+    "val_macro_f1": 0.7394239860360251,
+    "val_recall": 0.762114537444934,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 5,
+    "model": "Dual_tuned",
+    "threshold": 0.455,
+    "selection_distance": 0.07561254665903709,
+    "val_macro_f1": 0.7302009456264775,
+    "val_recall": 0.7709251101321586,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.1,
+      0.9
+    ]
+  },
+  {
+    "fold": 5,
+    "model": "Hybrid_tuned",
+    "threshold": 0.46,
+    "selection_distance": 0.08206785905380887,
+    "val_macro_f1": 0.7250719592507195,
+    "val_recall": 0.7665198237885462,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.1,
+      0.1,
+      0.8
+    ]
+  },
+  {
+    "fold": 6,
+    "model": "LR",
+    "threshold": 0.33,
+    "selection_distance": 0.08307436465537811,
+    "val_macro_f1": 0.7206730769230769,
+    "val_recall": 0.775330396475771,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 6,
+    "model": "LR_balanced",
+    "threshold": 0.42,
+    "selection_distance": 0.09009806395100824,
+    "val_macro_f1": 0.7113086685823755,
+    "val_recall": 0.7841409691629956,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 6,
+    "model": "RF",
+    "threshold": 0.355,
+    "selection_distance": 0.0879954517978292,
+    "val_macro_f1": 0.7143696491522578,
+    "val_recall": 0.7797356828193832,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 6,
+    "model": "XGBoost",
+    "threshold": 0.32,
+    "selection_distance": 0.08486552505701934,
+    "val_macro_f1": 0.7151756462682641,
+    "val_recall": 0.7973568281938326,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 6,
+    "model": "LR_basic",
+    "threshold": 0.405,
+    "selection_distance": 0.08446381657511348,
+    "val_macro_f1": 0.7155361834248866,
+    "val_recall": 0.8061674008810573,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 6,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.41,
+    "selection_distance": 0.12260813535366133,
+    "val_macro_f1": 0.6773918646463387,
+    "val_recall": 0.8061674008810573,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 6,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.405,
+    "selection_distance": 0.07849611976842154,
+    "val_macro_f1": 0.7241646634615384,
+    "val_recall": 0.7797356828193832,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 6,
+    "model": "Dual_tuned",
+    "threshold": 0.42,
+    "selection_distance": 0.08481997640384568,
+    "val_macro_f1": 0.7176362589099288,
+    "val_recall": 0.7797356828193832,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.7,
+      0.30000000000000004
+    ]
+  },
+  {
+    "fold": 6,
+    "model": "Hybrid_tuned",
+    "threshold": 0.425,
+    "selection_distance": 0.08527012252123503,
+    "val_macro_f1": 0.716217633503837,
+    "val_recall": 0.7841409691629956,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.7,
+      0.1,
+      0.2
+    ]
+  },
+  {
+    "fold": 7,
+    "model": "LR",
+    "threshold": 0.33,
+    "selection_distance": 0.13749780466558192,
+    "val_macro_f1": 0.6809081496376105,
+    "val_recall": 0.7312775330396476,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 7,
+    "model": "LR_balanced",
+    "threshold": 0.425,
+    "selection_distance": 0.1365580876386859,
+    "val_macro_f1": 0.6795366795366795,
+    "val_recall": 0.73568281938326,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 7,
+    "model": "RF",
+    "threshold": 0.345,
+    "selection_distance": 0.1148872915760535,
+    "val_macro_f1": 0.6853291274848232,
+    "val_recall": 0.7929515418502202,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 7,
+    "model": "XGBoost",
+    "threshold": 0.33,
+    "selection_distance": 0.12230408191729933,
+    "val_macro_f1": 0.6869612068965517,
+    "val_recall": 0.7533039647577092,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 7,
+    "model": "LR_basic",
+    "threshold": 0.445,
+    "selection_distance": 0.12243920450863562,
+    "val_macro_f1": 0.6986659912191827,
+    "val_recall": 0.7312775330396476,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 7,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.395,
+    "selection_distance": 0.14484288243658783,
+    "val_macro_f1": 0.658105280677144,
+    "val_recall": 0.7709251101321586,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 7,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.405,
+    "selection_distance": 0.12191741187025494,
+    "val_macro_f1": 0.684118392123124,
+    "val_recall": 0.762114537444934,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 7,
+    "model": "Dual_tuned",
+    "threshold": 0.415,
+    "selection_distance": 0.12381114737058543,
+    "val_macro_f1": 0.6853323040003352,
+    "val_recall": 0.7533039647577092,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.8,
+      0.19999999999999996
+    ]
+  },
+  {
+    "fold": 7,
+    "model": "Hybrid_tuned",
+    "threshold": 0.445,
+    "selection_distance": 0.1264720870635519,
+    "val_macro_f1": 0.6938283873104778,
+    "val_recall": 0.7312775330396476,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.8,
+      0.1,
+      0.1
+    ]
+  },
+  {
+    "fold": 8,
+    "model": "LR",
+    "threshold": 0.33,
+    "selection_distance": 0.10471040566487562,
+    "val_macro_f1": 0.6980032979638657,
+    "val_recall": 0.7763157894736842,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 8,
+    "model": "LR_balanced",
+    "threshold": 0.44,
+    "selection_distance": 0.1044253339232106,
+    "val_macro_f1": 0.7022896645960499,
+    "val_recall": 0.7631578947368421,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 8,
+    "model": "RF",
+    "threshold": 0.35,
+    "selection_distance": 0.10611253308529868,
+    "val_macro_f1": 0.6939019707644637,
+    "val_recall": 0.7982456140350878,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 8,
+    "model": "XGBoost",
+    "threshold": 0.355,
+    "selection_distance": 0.11233849411893689,
+    "val_macro_f1": 0.7102349495370832,
+    "val_recall": 0.7324561403508771,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 8,
+    "model": "LR_basic",
+    "threshold": 0.435,
+    "selection_distance": 0.09812030996370295,
+    "val_macro_f1": 0.7074030552291422,
+    "val_recall": 0.7675438596491229,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 8,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.405,
+    "selection_distance": 0.11048118943568308,
+    "val_macro_f1": 0.689518810564317,
+    "val_recall": 0.8201754385964912,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 8,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.445,
+    "selection_distance": 0.10851244444592167,
+    "val_macro_f1": 0.7150719267654752,
+    "val_recall": 0.7324561403508771,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 8,
+    "model": "Dual_tuned",
+    "threshold": 0.455,
+    "selection_distance": 0.09083774439012814,
+    "val_macro_f1": 0.7272424393863675,
+    "val_recall": 0.7456140350877193,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.3,
+      0.7
+    ]
+  },
+  {
+    "fold": 8,
+    "model": "Hybrid_tuned",
+    "threshold": 0.43,
+    "selection_distance": 0.08795038701322837,
+    "val_macro_f1": 0.7120671124910437,
+    "val_recall": 0.7982456140350878,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.3,
+      0.4,
+      0.3
+    ]
+  },
+  {
+    "fold": 9,
+    "model": "LR",
+    "threshold": 0.41,
+    "selection_distance": 0.09436414250810535,
+    "val_macro_f1": 0.7298881484790198,
+    "val_recall": 0.7368421052631579,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 9,
+    "model": "LR_balanced",
+    "threshold": 0.505,
+    "selection_distance": 0.09345525151423757,
+    "val_macro_f1": 0.7210450505947259,
+    "val_recall": 0.75,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 9,
+    "model": "RF",
+    "threshold": 0.365,
+    "selection_distance": 0.08597620147155259,
+    "val_macro_f1": 0.716217633503837,
+    "val_recall": 0.7807017543859649,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 9,
+    "model": "XGBoost",
+    "threshold": 0.355,
+    "selection_distance": 0.06566592400359782,
+    "val_macro_f1": 0.7360497266658041,
+    "val_recall": 0.7850877192982456,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 9,
+    "model": "LR_basic",
+    "threshold": 0.395,
+    "selection_distance": 0.10713352340223337,
+    "val_macro_f1": 0.6928664765977667,
+    "val_recall": 0.8201754385964912,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 9,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.475,
+    "selection_distance": 0.095163890076243,
+    "val_macro_f1": 0.7078304597701149,
+    "val_recall": 0.7763157894736842,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 9,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.49,
+    "selection_distance": 0.07288884167089399,
+    "val_macro_f1": 0.7469643210647338,
+    "val_recall": 0.75,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 9,
+    "model": "Dual_tuned",
+    "threshold": 0.47,
+    "selection_distance": 0.06406988166611584,
+    "val_macro_f1": 0.7404684293130508,
+    "val_recall": 0.7763157894736842,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "fold": 9,
+    "model": "Hybrid_tuned",
+    "threshold": 0.48,
+    "selection_distance": 0.057742333836033,
+    "val_macro_f1": 0.7442164809186086,
+    "val_recall": 0.7850877192982456,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.1,
+      0.2,
+      0.7
+    ]
+  },
+  {
+    "fold": 10,
+    "model": "LR",
+    "threshold": 0.255,
+    "selection_distance": 0.15664791731747182,
+    "val_macro_f1": 0.6435107376283846,
+    "val_recall": 0.7929515418502202,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 10,
+    "model": "LR_balanced",
+    "threshold": 0.355,
+    "selection_distance": 0.16078168399319365,
+    "val_macro_f1": 0.6400023717407095,
+    "val_recall": 0.7841409691629956,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 10,
+    "model": "RF",
+    "threshold": 0.375,
+    "selection_distance": 0.12519520659820746,
+    "val_macro_f1": 0.6983822286611131,
+    "val_recall": 0.7268722466960352,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 10,
+    "model": "XGBoost",
+    "threshold": 0.33,
+    "selection_distance": 0.1094815808631689,
+    "val_macro_f1": 0.6957632773483904,
+    "val_recall": 0.7665198237885462,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 10,
+    "model": "LR_basic",
+    "threshold": 0.365,
+    "selection_distance": 0.15194303159257067,
+    "val_macro_f1": 0.6528559325812637,
+    "val_recall": 0.762114537444934,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 10,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.41,
+    "selection_distance": 0.16149747068119627,
+    "val_macro_f1": 0.6518624513705675,
+    "val_recall": 0.73568281938326,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 10,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.405,
+    "selection_distance": 0.11151039165532928,
+    "val_macro_f1": 0.6912526868879867,
+    "val_recall": 0.775330396475771,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 10,
+    "model": "Dual_tuned",
+    "threshold": 0.395,
+    "selection_distance": 0.11374651120118551,
+    "val_macro_f1": 0.6868316274415793,
+    "val_recall": 0.788546255506608,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "fold": 10,
+    "model": "Hybrid_tuned",
+    "threshold": 0.4,
+    "selection_distance": 0.11691311050142966,
+    "val_macro_f1": 0.6848564684564398,
+    "val_recall": 0.7797356828193832,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.1,
+      0.1,
+      0.8
+    ]
+  },
+  {
+    "fold": 11,
+    "model": "LR",
+    "threshold": 0.335,
+    "selection_distance": 0.10882361257931415,
+    "val_macro_f1": 0.693079767564712,
+    "val_recall": 0.7797356828193832,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 11,
+    "model": "LR_balanced",
+    "threshold": 0.44,
+    "selection_distance": 0.11151039165532928,
+    "val_macro_f1": 0.6912526868879867,
+    "val_recall": 0.775330396475771,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 11,
+    "model": "RF",
+    "threshold": 0.355,
+    "selection_distance": 0.09308566559472778,
+    "val_macro_f1": 0.7069518684657421,
+    "val_recall": 0.7973568281938326,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 11,
+    "model": "XGBoost",
+    "threshold": 0.355,
+    "selection_distance": 0.06411355451377153,
+    "val_macro_f1": 0.7362750668097553,
+    "val_recall": 0.7929515418502202,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 11,
+    "model": "LR_basic",
+    "threshold": 0.45,
+    "selection_distance": 0.11930153084327313,
+    "val_macro_f1": 0.6902168703570573,
+    "val_recall": 0.7533039647577092,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 11,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.405,
+    "selection_distance": 0.10826849258221816,
+    "val_macro_f1": 0.6917315074177819,
+    "val_recall": 0.8546255506607929,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 11,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.455,
+    "selection_distance": 0.08507998949238511,
+    "val_macro_f1": 0.7261752265861027,
+    "val_recall": 0.7577092511013216,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 11,
+    "model": "Dual_tuned",
+    "threshold": 0.435,
+    "selection_distance": 0.07994149347774854,
+    "val_macro_f1": 0.7201022151605191,
+    "val_recall": 0.7973568281938326,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.1,
+      0.9
+    ]
+  },
+  {
+    "fold": 11,
+    "model": "Hybrid_tuned",
+    "threshold": 0.43,
+    "selection_distance": 0.08979543288129638,
+    "val_macro_f1": 0.7102434770663297,
+    "val_recall": 0.7973568281938326,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.1,
+      0.1,
+      0.8
+    ]
+  },
+  {
+    "fold": 12,
+    "model": "LR",
+    "threshold": 0.33,
+    "selection_distance": 0.12972612913466577,
+    "val_macro_f1": 0.6759292125145784,
+    "val_recall": 0.762114537444934,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 12,
+    "model": "LR_balanced",
+    "threshold": 0.435,
+    "selection_distance": 0.13322289898943282,
+    "val_macro_f1": 0.6769675012554702,
+    "val_recall": 0.748898678414097,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 12,
+    "model": "RF",
+    "threshold": 0.345,
+    "selection_distance": 0.10792838929823385,
+    "val_macro_f1": 0.6973958333333333,
+    "val_recall": 0.7665198237885462,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 12,
+    "model": "XGBoost",
+    "threshold": 0.315,
+    "selection_distance": 0.12358549179422208,
+    "val_macro_f1": 0.6810359231411863,
+    "val_recall": 0.7665198237885462,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 12,
+    "model": "LR_basic",
+    "threshold": 0.41,
+    "selection_distance": 0.12662387810638692,
+    "val_macro_f1": 0.6806471656629385,
+    "val_recall": 0.7577092511013216,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 12,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.435,
+    "selection_distance": 0.12868968190467883,
+    "val_macro_f1": 0.6746377847678963,
+    "val_recall": 0.7709251101321586,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 12,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.4,
+    "selection_distance": 0.12674826599800568,
+    "val_macro_f1": 0.6777535246546912,
+    "val_recall": 0.7665198237885462,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 12,
+    "model": "Dual_tuned",
+    "threshold": 0.45,
+    "selection_distance": 0.12512114659628004,
+    "val_macro_f1": 0.6954412898872071,
+    "val_recall": 0.7312775330396476,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.4,
+      0.6
+    ]
+  },
+  {
+    "fold": 12,
+    "model": "Hybrid_tuned",
+    "threshold": 0.415,
+    "selection_distance": 0.12016066299066379,
+    "val_macro_f1": 0.6815603850919836,
+    "val_recall": 0.7797356828193832,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.2,
+      0.2,
+      0.6
+    ]
+  },
+  {
+    "fold": 13,
+    "model": "LR",
+    "threshold": 0.3,
+    "selection_distance": 0.12959306269051338,
+    "val_macro_f1": 0.680440968983906,
+    "val_recall": 0.75,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 13,
+    "model": "LR_balanced",
+    "threshold": 0.385,
+    "selection_distance": 0.1307414015438245,
+    "val_macro_f1": 0.6759292125145784,
+    "val_recall": 0.7587719298245614,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 13,
+    "model": "RF",
+    "threshold": 0.38,
+    "selection_distance": 0.060799863743432096,
+    "val_macro_f1": 0.742344114372943,
+    "val_recall": 0.7807017543859649,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 13,
+    "model": "XGBoost",
+    "threshold": 0.345,
+    "selection_distance": 0.06545992183119444,
+    "val_macro_f1": 0.7374493878337993,
+    "val_recall": 0.7807017543859649,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 13,
+    "model": "LR_basic",
+    "threshold": 0.405,
+    "selection_distance": 0.10476122029551382,
+    "val_macro_f1": 0.7036923704610363,
+    "val_recall": 0.7587719298245614,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 13,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.42,
+    "selection_distance": 0.14451149775331532,
+    "val_macro_f1": 0.6700205657985987,
+    "val_recall": 0.7368421052631579,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 13,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.435,
+    "selection_distance": 0.06655654047968419,
+    "val_macro_f1": 0.7445704739294821,
+    "val_recall": 0.7631578947368421,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 13,
+    "model": "Dual_tuned",
+    "threshold": 0.43,
+    "selection_distance": 0.07066818716661982,
+    "val_macro_f1": 0.7396953405017921,
+    "val_recall": 0.7631578947368421,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.1,
+      0.9
+    ]
+  },
+  {
+    "fold": 13,
+    "model": "Hybrid_tuned",
+    "threshold": 0.43,
+    "selection_distance": 0.0843259872750888,
+    "val_macro_f1": 0.726439695762405,
+    "val_recall": 0.7587719298245614,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.1,
+      0.1,
+      0.8
+    ]
+  },
+  {
+    "fold": 14,
+    "model": "LR",
+    "threshold": 0.33,
+    "selection_distance": 0.13386035912235295,
+    "val_macro_f1": 0.6726467826320262,
+    "val_recall": 0.7587719298245614,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 14,
+    "model": "LR_balanced",
+    "threshold": 0.4,
+    "selection_distance": 0.14004628846857975,
+    "val_macro_f1": 0.6603498672047716,
+    "val_recall": 0.7894736842105263,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 14,
+    "model": "RF",
+    "threshold": 0.33,
+    "selection_distance": 0.1213293052709634,
+    "val_macro_f1": 0.678826172757317,
+    "val_recall": 0.793859649122807,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 14,
+    "model": "XGBoost",
+    "threshold": 0.34,
+    "selection_distance": 0.10630891368273607,
+    "val_macro_f1": 0.6963629250695073,
+    "val_recall": 0.7763157894736842,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 14,
+    "model": "LR_basic",
+    "threshold": 0.4,
+    "selection_distance": 0.13390685234658983,
+    "val_macro_f1": 0.6669260769735728,
+    "val_recall": 0.7850877192982456,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 14,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.45,
+    "selection_distance": 0.15882007195726908,
+    "val_macro_f1": 0.649255795280508,
+    "val_recall": 0.75,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 14,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.42,
+    "selection_distance": 0.12313584434681371,
+    "val_macro_f1": 0.6812185405186193,
+    "val_recall": 0.7675438596491229,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 14,
+    "model": "Dual_tuned",
+    "threshold": 0.405,
+    "selection_distance": 0.11906631821294879,
+    "val_macro_f1": 0.6818712058088323,
+    "val_recall": 0.7850877192982456,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ]
+  },
+  {
+    "fold": 14,
+    "model": "Hybrid_tuned",
+    "threshold": 0.415,
+    "selection_distance": 0.11742496843625763,
+    "val_macro_f1": 0.6835257663835981,
+    "val_recall": 0.7850877192982456,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.2,
+      0.2,
+      0.6
+    ]
+  },
+  {
+    "fold": 15,
+    "model": "LR",
+    "threshold": 0.32,
+    "selection_distance": 0.11117112277496546,
+    "val_macro_f1": 0.6926982324552884,
+    "val_recall": 0.7709251101321586,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 15,
+    "model": "LR_balanced",
+    "threshold": 0.405,
+    "selection_distance": 0.11367226768785167,
+    "val_macro_f1": 0.6881485722464753,
+    "val_recall": 0.7797356828193832,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 15,
+    "model": "RF",
+    "threshold": 0.375,
+    "selection_distance": 0.10454805529677633,
+    "val_macro_f1": 0.706459761818838,
+    "val_recall": 0.7533039647577092,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 15,
+    "model": "XGBoost",
+    "threshold": 0.375,
+    "selection_distance": 0.0875830694698638,
+    "val_macro_f1": 0.7259036144578312,
+    "val_recall": 0.7533039647577092,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 15,
+    "model": "LR_basic",
+    "threshold": 0.455,
+    "selection_distance": 0.11483519481213225,
+    "val_macro_f1": 0.6994707085288103,
+    "val_recall": 0.7444933920704846,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 15,
+    "model": "LR_freq_ADASYN",
+    "threshold": 0.43,
+    "selection_distance": 0.1254845658285583,
+    "val_macro_f1": 0.6779302369939441,
+    "val_recall": 0.7709251101321586,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 15,
+    "model": "XGB_freq_ADASYN",
+    "threshold": 0.445,
+    "selection_distance": 0.11439625814467763,
+    "val_macro_f1": 0.7053965954364361,
+    "val_recall": 0.73568281938326,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  {
+    "fold": 15,
+    "model": "Dual_tuned",
+    "threshold": 0.405,
+    "selection_distance": 0.11367226768785167,
+    "val_macro_f1": 0.6881485722464753,
+    "val_recall": 0.7797356828193832,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.2,
+      0.8
+    ]
+  },
+  {
+    "fold": 15,
+    "model": "Hybrid_tuned",
+    "threshold": 0.42,
+    "selection_distance": 0.10721077756887216,
+    "val_macro_f1": 0.6947217578218294,
+    "val_recall": 0.7797356828193832,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.3,
+      0.5,
+      0.2
+    ]
+  }
+]

@@ -1,0 +1,708 @@
+{
+  "Dual_tuned": [
+    {
+      "threshold": 0.445,
+      "selection_distance": 0.013498381425976367,
+      "val_macro_f1": 0.7871799882743795,
+      "val_recall": 0.795774647887324,
+      "components": [
+        "LR_basic",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.4,
+        0.6
+      ]
+    },
+    {
+      "threshold": 0.435,
+      "selection_distance": 0.015263311204879268,
+      "val_macro_f1": 0.7847529433794442,
+      "val_recall": 0.7992957746478874,
+      "components": [
+        "LR_basic",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.6,
+        0.4
+      ]
+    },
+    {
+      "threshold": 0.44,
+      "selection_distance": 0.016017808636773233,
+      "val_macro_f1": 0.7845495439210297,
+      "val_recall": 0.795774647887324,
+      "components": [
+        "LR_basic",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "selection_distance": 0.019462005150315258,
+      "val_macro_f1": 0.784131455399061,
+      "val_recall": 0.7887323943661971,
+      "components": [
+        "LR_basic",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.7,
+        0.30000000000000004
+      ]
+    },
+    {
+      "threshold": 0.435,
+      "selection_distance": 0.02030812324929976,
+      "val_macro_f1": 0.7796918767507003,
+      "val_recall": 0.8028169014084507,
+      "components": [
+        "LR_basic",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.8,
+        0.19999999999999996
+      ]
+    },
+    {
+      "threshold": 0.42,
+      "selection_distance": 0.020873518315050354,
+      "val_macro_f1": 0.7791264816849497,
+      "val_recall": 0.8169014084507042,
+      "components": [
+        "LR_basic",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.9,
+        0.09999999999999998
+      ]
+    },
+    {
+      "threshold": 0.43,
+      "selection_distance": 0.02183052714663282,
+      "val_macro_f1": 0.7781808345220695,
+      "val_recall": 0.7992957746478874,
+      "components": [
+        "LR_basic",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.3,
+        0.7
+      ]
+    },
+    {
+      "threshold": 0.42,
+      "selection_distance": 0.02931454449269555,
+      "val_macro_f1": 0.7706854555073045,
+      "val_recall": 0.8063380281690141,
+      "components": [
+        "LR_basic",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.2,
+        0.8
+      ]
+    },
+    {
+      "threshold": 0.44,
+      "selection_distance": 0.030413522647837265,
+      "val_macro_f1": 0.7734241509257309,
+      "val_recall": 0.7852112676056338,
+      "components": [
+        "LR_basic",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.1,
+        0.9
+      ]
+    }
+  ],
+  "Hybrid_tuned": [
+    {
+      "threshold": 0.455,
+      "selection_distance": 0.014753456535465495,
+      "val_macro_f1": 0.7858645523853055,
+      "val_recall": 0.795774647887324,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.6,
+        0.2,
+        0.2
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "selection_distance": 0.016017808636773233,
+      "val_macro_f1": 0.7845495439210297,
+      "val_recall": 0.795774647887324,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.7,
+        0.2,
+        0.1
+      ]
+    },
+    {
+      "threshold": 0.445,
+      "selection_distance": 0.016577163499298338,
+      "val_macro_f1": 0.7834378015850579,
+      "val_recall": 0.7992957746478874,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.7,
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "selection_distance": 0.017289320602148616,
+      "val_macro_f1": 0.7832349468713105,
+      "val_recall": 0.795774647887324,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.5,
+        0.2,
+        0.3
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "selection_distance": 0.017289320602148616,
+      "val_macro_f1": 0.7832349468713105,
+      "val_recall": 0.795774647887324,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.6,
+        0.3,
+        0.1
+      ]
+    },
+    {
+      "threshold": 0.46,
+      "selection_distance": 0.017385583191899076,
+      "val_macro_f1": 0.7867599257478088,
+      "val_recall": 0.7887323943661971,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.8,
+        0.1,
+        0.1
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "selection_distance": 0.017469079677524698,
+      "val_macro_f1": 0.7843423881180379,
+      "val_recall": 0.7922535211267606,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.5,
+        0.1,
+        0.4
+      ]
+    },
+    {
+      "threshold": 0.46,
+      "selection_distance": 0.018406348197661505,
+      "val_macro_f1": 0.7854454571609188,
+      "val_recall": 0.7887323943661971,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.5,
+        0.3,
+        0.2
+      ]
+    },
+    {
+      "threshold": 0.44,
+      "selection_distance": 0.01856644963940015,
+      "val_macro_f1": 0.781920745266016,
+      "val_recall": 0.795774647887324,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.4,
+        0.1,
+        0.5
+      ]
+    },
+    {
+      "threshold": 0.44,
+      "selection_distance": 0.019204286644615123,
+      "val_macro_f1": 0.7808086297471498,
+      "val_recall": 0.7992957746478874,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.6,
+        0.1,
+        0.3
+      ]
+    },
+    {
+      "threshold": 0.44,
+      "selection_distance": 0.019848048499525726,
+      "val_macro_f1": 0.780606923174405,
+      "val_recall": 0.795774647887324,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.4,
+        0.2,
+        0.4
+      ]
+    },
+    {
+      "threshold": 0.455,
+      "selection_distance": 0.020547100707664755,
+      "val_macro_f1": 0.7828179043544738,
+      "val_recall": 0.7887323943661971,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.3,
+        0.1,
+        0.6
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "selection_distance": 0.021073974464981462,
+      "val_macro_f1": 0.780401416765053,
+      "val_recall": 0.7922535211267606,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.4,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "threshold": 0.445,
+      "selection_distance": 0.02230015235649972,
+      "val_macro_f1": 0.7790885471525876,
+      "val_recall": 0.7922535211267606,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.3,
+        0.2,
+        0.5
+      ]
+    },
+    {
+      "threshold": 0.445,
+      "selection_distance": 0.022421382882317046,
+      "val_macro_f1": 0.7779803540019518,
+      "val_recall": 0.795774647887324,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.5,
+        0.4,
+        0.1
+      ]
+    },
+    {
+      "threshold": 0.455,
+      "selection_distance": 0.02278842310229382,
+      "val_macro_f1": 0.7801920901968368,
+      "val_recall": 0.7887323943661971,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.4,
+        0.4,
+        0.2
+      ]
+    },
+    {
+      "threshold": 0.47,
+      "selection_distance": 0.024890764182770763,
+      "val_macro_f1": 0.7799789227120486,
+      "val_recall": 0.7852112676056338,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.2,
+        0.5,
+        0.3
+      ]
+    },
+    {
+      "threshold": 0.455,
+      "selection_distance": 0.025102960894514893,
+      "val_macro_f1": 0.7775678866587957,
+      "val_recall": 0.7887323943661971,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.3,
+        0.4,
+        0.3
+      ]
+    },
+    {
+      "threshold": 0.43,
+      "selection_distance": 0.025373099578589686,
+      "val_macro_f1": 0.7746269004214104,
+      "val_recall": 0.8063380281690141,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.2,
+        0.3,
+        0.5
+      ]
+    },
+    {
+      "threshold": 0.43,
+      "selection_distance": 0.025563909774436122,
+      "val_macro_f1": 0.7744360902255639,
+      "val_recall": 0.8028169014084507,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.2,
+        0.2,
+        0.6
+      ]
+    },
+    {
+      "threshold": 0.435,
+      "selection_distance": 0.0257681781817532,
+      "val_macro_f1": 0.77424144659613,
+      "val_recall": 0.7992957746478874,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.3,
+        0.3,
+        0.4
+      ]
+    },
+    {
+      "threshold": 0.46,
+      "selection_distance": 0.02587972203151739,
+      "val_macro_f1": 0.7861015084852294,
+      "val_recall": 0.778169014084507,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.2,
+        0.1,
+        0.7
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "selection_distance": 0.026281550518741204,
+      "val_macro_f1": 0.7762563490391592,
+      "val_recall": 0.7887323943661971,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.1,
+        0.3,
+        0.6
+      ]
+    },
+    {
+      "threshold": 0.48,
+      "selection_distance": 0.02732113465741907,
+      "val_macro_f1": 0.789815954545007,
+      "val_recall": 0.7746478873239436,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.2,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "threshold": 0.435,
+      "selection_distance": 0.02800093052109176,
+      "val_macro_f1": 0.7719990694789083,
+      "val_recall": 0.8063380281690141,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.4,
+        0.5,
+        0.1
+      ]
+    },
+    {
+      "threshold": 0.465,
+      "selection_distance": 0.028152307760984603,
+      "val_macro_f1": 0.7760449206547544,
+      "val_recall": 0.7852112676056338,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.1,
+        0.6,
+        0.3
+      ]
+    },
+    {
+      "threshold": 0.48,
+      "selection_distance": 0.028190880787724564,
+      "val_macro_f1": 0.7821636939489915,
+      "val_recall": 0.778169014084507,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.3,
+        0.6,
+        0.1
+      ]
+    },
+    {
+      "threshold": 0.415,
+      "selection_distance": 0.02894897218863368,
+      "val_macro_f1": 0.7710510278113664,
+      "val_recall": 0.8133802816901409,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.1,
+        0.4,
+        0.5
+      ]
+    },
+    {
+      "threshold": 0.475,
+      "selection_distance": 0.029038493301726608,
+      "val_macro_f1": 0.7808520980994793,
+      "val_recall": 0.778169014084507,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.1,
+        0.5,
+        0.4
+      ]
+    },
+    {
+      "threshold": 0.465,
+      "selection_distance": 0.029275575906315483,
+      "val_macro_f1": 0.7747343565525384,
+      "val_recall": 0.7852112676056338,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.1,
+        0.7,
+        0.2
+      ]
+    },
+    {
+      "threshold": 0.46,
+      "selection_distance": 0.029275575906315483,
+      "val_macro_f1": 0.7747343565525384,
+      "val_recall": 0.7852112676056338,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.3,
+        0.5,
+        0.2
+      ]
+    },
+    {
+      "threshold": 0.425,
+      "selection_distance": 0.02931454449269555,
+      "val_macro_f1": 0.7706854555073045,
+      "val_recall": 0.8063380281690141,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.1,
+        0.2,
+        0.7
+      ]
+    },
+    {
+      "threshold": 0.45,
+      "selection_distance": 0.029881948466227732,
+      "val_macro_f1": 0.7723238025115555,
+      "val_recall": 0.7887323943661971,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.2,
+        0.6,
+        0.2
+      ]
+    },
+    {
+      "threshold": 0.435,
+      "selection_distance": 0.030189049458120856,
+      "val_macro_f1": 0.7701081096832474,
+      "val_recall": 0.795774647887324,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.1,
+        0.1,
+        0.8
+      ]
+    },
+    {
+      "threshold": 0.46,
+      "selection_distance": 0.030413522647837265,
+      "val_macro_f1": 0.7734241509257309,
+      "val_recall": 0.7852112676056338,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.2,
+        0.7,
+        0.1
+      ]
+    },
+    {
+      "threshold": 0.46,
+      "selection_distance": 0.03272719240630786,
+      "val_macro_f1": 0.770804751808431,
+      "val_recall": 0.7852112676056338,
+      "components": [
+        "LR_basic",
+        "LR_freq_ADASYN",
+        "XGB_freq_ADASYN"
+      ],
+      "weights": [
+        0.1,
+        0.8,
+        0.1
+      ]
+    }
+  ]
+}

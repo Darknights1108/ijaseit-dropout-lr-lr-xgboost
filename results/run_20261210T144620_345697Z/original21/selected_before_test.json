@@ -1,0 +1,116 @@
+{
+  "LR": {
+    "threshold": 0.35,
+    "selection_distance": 0.018406348197661505,
+    "val_macro_f1": 0.7854454571609188,
+    "val_recall": 0.7887323943661971,
+    "components": [
+      "LR"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  "LR_balanced": {
+    "threshold": 0.45,
+    "selection_distance": 0.017469079677524698,
+    "val_macro_f1": 0.7843423881180379,
+    "val_recall": 0.7922535211267606,
+    "components": [
+      "LR_balanced"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  "RF": {
+    "threshold": 0.37,
+    "selection_distance": 0.05081706048183466,
+    "val_macro_f1": 0.7581824237855652,
+    "val_recall": 0.7711267605633803,
+    "components": [
+      "RF"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  "XGBoost": {
+    "threshold": 0.36,
+    "selection_distance": 0.029038493301726608,
+    "val_macro_f1": 0.7808520980994793,
+    "val_recall": 0.778169014084507,
+    "components": [
+      "XGBoost"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  "LR_basic": {
+    "threshold": 0.46,
+    "selection_distance": 0.019462005150315258,
+    "val_macro_f1": 0.784131455399061,
+    "val_recall": 0.7887323943661971,
+    "components": [
+      "LR_basic"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  "LR_freq_ADASYN": {
+    "threshold": 0.43,
+    "selection_distance": 0.03289376043534731,
+    "val_macro_f1": 0.7671062395646527,
+    "val_recall": 0.8133802816901409,
+    "components": [
+      "LR_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  "XGB_freq_ADASYN": {
+    "threshold": 0.435,
+    "selection_distance": 0.03109937157275135,
+    "val_macro_f1": 0.7710135898134808,
+    "val_recall": 0.7887323943661971,
+    "components": [
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      1.0
+    ]
+  },
+  "Dual_tuned": {
+    "threshold": 0.445,
+    "selection_distance": 0.013498381425976367,
+    "val_macro_f1": 0.7871799882743795,
+    "val_recall": 0.795774647887324,
+    "components": [
+      "LR_basic",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.4,
+      0.6
+    ]
+  },
+  "Hybrid_tuned": {
+    "threshold": 0.455,
+    "selection_distance": 0.014753456535465495,
+    "val_macro_f1": 0.7858645523853055,
+    "val_recall": 0.795774647887324,
+    "components": [
+      "LR_basic",
+      "LR_freq_ADASYN",
+      "XGB_freq_ADASYN"
+    ],
+    "weights": [
+      0.6,
+      0.2,
+      0.2
+    ]
+  }
+}
