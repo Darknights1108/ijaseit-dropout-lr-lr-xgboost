@@ -2,11 +2,24 @@
 
 Reproducibility materials for **Evaluating an LR–LR–XGBoost Hybrid for Enrollment-Stage Student Dropout Prediction**, by Ang Zhen Loong and Tee Connie.
 
-## Main finding and scope
+## Expanded experiments • 13 December 2026
+
+Open **IJASEIT_Extended.ipynb** from the project root. It includes the prior core analyses, then the matched DT, RBF SVM, voting, stacking, raw LR–XGBoost blend and H1–H5 comparisons. The earlier notebook remains available for the core study. The scripts and saved results are required alongside the new notebook.
+
+- To check the distribution, run `python verify_results.py` and `python verify_extension.py`. Both checks use only the standard library. The first checks the manifest and core results. The second recomputes 168 holdout rows and 1,260 outer-fold rows, checks split separation and tests the 48 exploratory Holm-adjusted comparisons.
+- To refit the extension, install the packages listed below and run `python extended_experiments.py`. To use two parallel scenarios, supply a fresh output directory and worker count, e.g. `python extended_experiments.py reruns/new_study 2`. Each fit uses up to four numerical workers. The recorded run used two scenarios at once.
+- Results in `results/extension_20261213` include the design, 21 models per scenario, decision cutoffs before evaluation, fold assignments, scores, paired comparisons and repeated validation summaries. In each scenario, fold_00 is the historical holdout and fold_01 to fold_15 are the repeated outer splits. The evaluation and validation files contain dropout scores by original UCI row ID. Hard is a vote share. Its AUC describes coarse rankings and its Brier statistic is descriptive only. All cross-fitted SVM calibration and stack training use the fitting partition only.
+- The SVM uses sigmoid calibration and the RF–XGBoost stack uses an LR meta-learner. Hard votes use the fraction of the two probabilities reaching 0.5. H1 uses a validation choice among three original shares. H2 to H5 fix the historical weights and reselect thresholds. Some earlier baseline settings were unspecified so these are matched reconstructions. Core tests retain the original five-comparison family. The 12 additions form a separate exploratory family per scenario. No correction across families or scenarios is claimed.
+- On 21 fields the raw LR–XGBoost blend had holdout Macro F1 0.7775 and dropout recall 0.7676 versus 0.7651 and 0.7570 for the main hybrid. Their development-fold means for Macro F1 were 0.7520 and 0.7571. These results do not establish a consistently preferred model.
+- `build_extended_notebook.py` regenerates the executed notebook from the archived core copy. Regenerating a distributed file changes its manifest hash. Use a separate checkout when rebuilding.
+
+## Core study (original nine models)
+
+### Main finding and scope
 
 The matched-threshold historical holdout comparison does not establish that the three-branch hybrid improves on simpler LR or XGBoost baselines. Financial-variable timing is unverified; the financial-exclusion and three-class analyses quantify limitations. This is retrospective research, not a validated student-risk service.
 
-## Files and quick verification
+### Core files and quick verification
 
 - `Stable_LR_LR_XGBoost_Hybrid_Model_IJASEIT_Revised.ipynb`: executed notebook with saved analysis outputs. Default mode displays the completed run.
 - `revision_experiments.py`: implementation used by the notebook.
@@ -16,7 +29,7 @@ The matched-threshold historical holdout comparison does not establish that the 
 
 From the extracted repository folder, run `python verify_results.py`. This check requires only Python's standard library and does not retrain models or change saved results.
 
-## Re-running the experiments
+### Re-running the core experiments
 
 The recorded experiment used Python 3.14.2. Create an isolated environment and install the exact versions from `results/run_20261210T144620_345697Z/requirements-lock.txt`. Then run `python -u revision_experiments.py`. Every run creates a new timestamped results directory. Full retraining is computationally more expensive than verification.
 
